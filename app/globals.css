@@ -1,0 +1,34 @@
+@import "tailwindcss";
+
+:root {
+  --background: #ffffff;
+  --foreground: #171717;
+}
+
+@theme inline {
+  /* Colors - matching mobile app */
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+
+  /* Primary color - pure black */
+  --color-primary-50: #F5F5F5;
+  --color-primary-100: #E5E5E5;
+  --color-primary-200: #CCCCCC;
+  --color-primary-300: #B3B3B3;
+  --color-primary-400: #666666;
+  --color-primary-500: #000000;
+  --color-primary-600: #000000;
+  --color-primary-700: #000000;
+  --color-primary-800: #000000;
+  --color-primary-900: #000000;
+  --color-primary: #000000;
+
+  /* Fonts - DM Sans (sans) and Crimson Pro (serif) */
+  --font-sans: var(--font-dm-sans);
+  --font-serif: var(--font-crimson-pro);
+}
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+}
